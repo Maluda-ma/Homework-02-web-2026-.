@@ -1,0 +1,36 @@
+.main-header {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.profile-picture {
+  height: 130px;
+  width: 130 px;
+  border-radius: 50%;
+}
+
+.second-header {
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+li {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: small;
+}
+
+h2 {
+  font-size: large;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.div-for-background {
+  background-color: aqua;
+}
+p {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: small;
+}
+
+span {
+  background-color: yellow;
+}

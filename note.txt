@@ -1,0 +1,7 @@
+1.<div class="section" id="profile-section"> is parent of <h2>User Profile</h2>.
+2.yes class email is sibling of class username.
+3.div class="section" id="posts-section"> this is parent of all .post elements.
+4.<h2>Friends List</h2> and <ul>  </ul> are children of #friends-section.
+5.yes
+6.yes
+7.<li></li>
